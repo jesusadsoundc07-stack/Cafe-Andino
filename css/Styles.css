@@ -1,0 +1,308 @@
+.imagen-carrusel {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.btn-primary {
+    background-color: #8B5E3C;
+    border-color: #8B5E3C;
+}
+
+.btn-primary:hover {
+    background-color: #68432B;
+    border-color: #68432B;
+}
+
+.btn-secondary {
+    background-color: #C58B3D;
+    border-color: #C58B3D;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #A66F2D;
+    border-color: #A66F2D;
+    color: white;
+}
+.portada {
+    background-color: #D8C2A3;
+}
+.navbar-cafe {
+    background-color: #2B190F;
+}
+
+.navbar-cafe .navbar-brand,
+.navbar-cafe .nav-link {
+    color: #FFFFFF;
+}
+
+.navbar-cafe .nav-link:hover,
+.navbar-cafe .navbar-brand:hover {
+    color: #C58B3D;
+}
+.indicadores {
+    background-color: #2B190F;
+    color: #FFFFFF;
+}
+
+.indicadores h2 {
+    color: #C58B3D;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.indicadores p {
+    margin-bottom: 0;
+}
+.nosotros {
+    background-color: #D8C2A3;
+}
+
+.nosotros h2 {
+    color: #2B190F;
+    font-weight: bold;
+}
+.testimonios {
+    background-color: #F5EEE3;
+}
+
+.testimonios h2 {
+    color: #2B190F;
+    font-weight: bold;
+}
+
+.testimonios .card {
+    border: none;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+}
+.footer {
+    background-color: #2B190F;
+    color: #FFFFFF;
+}
+
+.footer h5 {
+    color: #C58B3D;
+    font-weight: bold;
+}
+.portada-procesos {
+    background-color: #D8C2A3;
+}
+
+.portada-procesos h1 {
+    color: #2B190F;
+    font-weight: bold;
+}
+
+.portada-procesos p {
+    color: #2B190F;
+    font-size: 17px;
+    line-height: 1.7;
+}
+.etapas {
+    background-color: #F5EEE3;
+}
+
+.etapas h2 {
+    color: #2B190F;
+    font-weight: bold;
+}
+
+.etapas .card {
+    border: none;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+}
+
+.etapas .card-title {
+    color: #8B5E3C;
+    font-weight: bold;
+}
+
+.etapas .card-text {
+    color: #444444;
+    line-height: 1.6;
+}
+.calidad {
+    background-color: #D8C2A3;
+}
+
+.calidad h2 {
+    color: #2B190F;
+    font-weight: bold;
+}
+
+.calidad p {
+    color: #2B190F;
+    line-height: 1.7;
+}
+.calidad h5 {
+    color: #8B5E3C;
+    font-weight: bold;
+    margin-top: 18px;
+}
+
+.calidad img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+.calidad .card {
+    border: 1px solid #D8C2A3;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.calidad .card-header {
+    background-color: #2B190F;
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+.calidad .list-group-item {
+    background-color: #F5EEE3;
+    color: #2B190F;
+}
+.ficha-calidad {
+    border: 1px solid #D8C2A3;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+.ficha-calidad .list-group-item {
+    background-color: #F5EEE3;
+    color: #2B190F;
+    padding: 14px;
+    line-height: 1.5;
+}
+.certificaciones {
+    background-color: #F5EEE3;
+}
+
+.certificaciones h2 {
+    color: #2B190F;
+    font-weight: bold;
+}
+
+.certificaciones .card {
+    border: none;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+}
+
+.certificaciones .card-title {
+    color: #8B5E3C;
+    font-weight: bold;
+}
+.portada-productos {
+    background-image: linear-gradient(
+        rgba(43, 25, 15, 0.65),
+        rgba(43, 25, 15, 0.65)
+    ), url("../img/sacoscafe.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #FFFFFF;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+}
+
+.portada-productos h1 {
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+.portada-productos p {
+    color: #FFFFFF;
+    font-size: 18px;
+    line-height: 1.7;
+}
+.catalogo {
+    background-color: #F5EEE3;
+}
+
+.catalogo h2 {
+    color: #2B190F;
+    font-weight: bold;
+}
+
+.catalogo p {
+    color: #2B190F;
+}
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+/* PORTADA CONTACTO */
+.hero-contacto {
+    min-height: 450px;
+    background: linear-gradient(rgba(43, 25, 15, 0.65), rgba(43, 25, 15, 0.65)),
+    url("../img/Cafesacocontacto.jpg") center/cover no-repeat;
+    padding: 80px 0;
+}
+
+
+/* MAPA RESPONSIVE */
+.mapa-contacto {
+    width: 100%;
+    height: 260px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.mapa-contacto iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+
+/* PREGUNTAS FRECUENTES */
+.preguntas-frecuentes {
+    background-color: #F5EEE3;
+}
+
+.preguntas-frecuentes h2 {
+    color: #2B190F;
+}
+
+.preguntas-frecuentes .card {
+    border: none;
+    border-radius: 18px;
+}
+
+/* FOOTER */
+.footer-cafe {
+    background-color: #2B190F;
+    color: #F5EEE3;
+}
+
+.footer-cafe a {
+    color: #D8C2A3;
+    text-decoration: none;
+}
+
+.footer-cafe a:hover {
+    color: #C58B3D;
+}
+
+.footer-cafe hr {
+    border-color: #D8C2A3;
+}
+
+.servicios {
+    background-color: #F5EEE3;
+}
+
+.servicios h2 {
+    color: #2B190F;
+    font-weight: bold;
+}
